@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Free Online Invoice Generator — India GST &amp; International PDF Invoices (No Sign-Up)</title>
+    <meta
+      name="description"
+      content="Create and download compliant PDF invoices online for free. Supports India GST (CGST, SGST, IGST, HSN/SAC, GSTIN) and International VAT/Sales Tax with zero server data storage."
+    />
+    <meta
+      name="keywords"
+      content="free invoice generator, GST invoice generator India, online invoice maker PDF, international invoice generator, CGST SGST IGST calculator, privacy-first invoice app, no signup invoice generator"
+    />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <link rel="canonical" href="https://invoicegenerator.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://invoicegenerator.app/" />
+    <meta property="og:title" content="Free Online Invoice Generator — India GST &amp; International PDF" />
+    <meta
+      property="og:description"
+      content="Generate India GST (CGST/SGST/IGST) and International VAT/Sales Tax invoices instantly in your browser. Zero sign-up, zero server storage, crisp A4 PDF download."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Free Online Invoice Generator — India GST &amp; International PDF" />
+    <meta
+      name="twitter:description"
+      content="Free, privacy-first online invoice generator with India GST &amp; International support and instant browser-side PDF export."
+    />
+
+    <!-- Structured Data (SEO & AEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Free Online Invoice Generator",
+            "url": "https://invoicegenerator.app/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Any (Web Browser)",
+            "browserRequirements": "Requires JavaScript",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "India GST Tax Invoice and Bill of Supply generation",
+              "Automatic CGST + SGST vs IGST calculation based on Place of Supply",
+              "15-character GSTIN format validation and HSN/SAC code fields",
+              "International multi-currency VAT and Sales Tax invoicing",
+              "100% client-side A4 vector PDF export with zero server data storage",
+              "Browser-only localStorage draft auto-save with instant Clear All"
+            ]
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to Create and Download a Compliant Invoice PDF Online",
+            "description": "Generate an Indian GST or International invoice PDF directly in your browser without creating an account.",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Select Compliance Mode and Currency",
+                "text": "Choose India (GST) for INR invoices with CGST, SGST, and IGST rules, or International for global currencies and VAT or Sales Tax."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Enter Seller and Buyer Details",
+                "text": "Fill in your business name, address, and GSTIN or Tax ID, followed by your customer details and Place of Supply."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Add Line Items and Tax Rates",
+                "text": "Add item descriptions, HSN/SAC or SKU codes, quantities, rates, discounts, and applicable tax percentages."
+              },
+              {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Download A4 PDF",
+                "text": "Review the live A4 preview and click Download PDF to save the generated invoice directly from your browser."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does this online invoice generator save my business or customer data on a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. All invoice calculations, logo previews, and PDF generation run 100% locally inside your web browser. Drafts are saved only in your browser localStorage for convenience and can be erased immediately with the Clear All button."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does India GST calculation choose between CGST/SGST and IGST?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "When the Seller State and Buyer Place of Supply are in the same Indian state or union territory, the tax rate is split equally into CGST and SGST. When they are in different states, IGST is applied automatically."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use this tool for international clients outside India?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. You can switch to International mode for USD, EUR, GBP, AUD, CAD, SGD, AED, and more with customizable VAT or Sales Tax labels, or enable Export / LUT zero-rated billing in India GST mode."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is this invoice generator free without sign-up?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. You can generate and download unlimited A4 PDF invoices without creating an account or signing in."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--app-html--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

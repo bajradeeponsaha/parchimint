@@ -1,0 +1,14 @@
+# Free Online Invoice Generator (India GST & International)
+
+> A free, privacy-first, 100% browser-based online invoice generator built for Indian GST and international VAT/sales tax compliance, with instant client-side A4 PDF export and zero server-side data storage.
+
+## Key Capabilities
+- **India GST Mode (INR ₹):** Supports `Tax Invoice` and `Bill of Supply`, 15-character GSTIN format validation, HSN/SAC line item codes, Place of Supply detection (automatic 50/50 CGST + SGST split for intra-state vs. IGST for inter-state), Export/LUT zero-rated toggle, Reverse Charge indicator, GST rate presets (0%, 5%, 12%, 18%, 28%), and Amount in Words in Indian numbering (Lakhs/Crores).
+- **International Mode:** Supports USD, EUR, GBP, AUD, CAD, SGD, AED, JPY, and CHF; customizable tax labels (VAT, Sales Tax, GST, No Tax); customizable Tax ID labels (VAT ID, EIN, ABN, TIN); selectable date formats; and International numbering for Amount in Words (Millions/Billions).
+- **Privacy & IT Law Compliance (India IT Act / DPDP Act 2023 & GDPR):** No accounts, no backend database, and zero transmission of invoice details to any server. Drafts are stored strictly in browser `localStorage` for user convenience and can be wiped immediately using the **Clear All** button.
+- **PDF Output:** Generates clean, text-selectable A4 vector PDFs directly inside the browser.
+
+## Frequently Asked Questions
+- **Does this invoice generator store my business or client data?** No. All calculations, logo previews, and PDF generation occur locally inside your web browser. Nothing is sent to or saved on a server.
+- **Is it free and does it require sign-up?** Yes, it is completely free for MVP use with no account or login required.
+- **How does it handle CGST, SGST, and IGST?** In India GST mode, when the Seller State and Buyer Place of Supply match, tax is automatically split equally into CGST and SGST. When they differ, IGST is applied automatically.
