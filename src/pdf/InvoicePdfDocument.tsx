@@ -267,7 +267,7 @@ export function InvoicePdfDocument({ invoice, totals }: InvoicePdfDocumentProps)
   return (
     <Document
       title={`${docTitle} ${invoice.invoiceNumber || ''}`.trim()}
-      author={invoice.seller.name || 'Invoice Generator'}
+      author={invoice.seller.name || 'ParchiMint'}
     >
       <Page size="A4" style={[styles.page, { borderTopWidth: 4, borderTopColor: theme.hex }]}>
         {/* Header */}

@@ -1,4 +1,4 @@
-# InvoiceFlow Design System (Modern & Colorful UI / Tailwind CSS)
+# ParchiMint Design System (Modern & Colorful UI / Tailwind CSS)
 
 Every UI component, view, and layout in this repository follows a modern, vibrant, high-clarity SaaS aesthetic: crisp elevation, purposeful color coding, smooth micro-interactions, and effortless invoicing ergonomics.
 

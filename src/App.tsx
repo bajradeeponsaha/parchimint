@@ -550,7 +550,7 @@ export function App() {
           </div>
           <div className="leading-tight">
             <span className="text-sm font-bold tracking-tight bg-gradient-to-r from-indigo-600 to-violet-600 dark:from-indigo-400 dark:to-violet-400 bg-clip-text text-transparent">
-              InvoiceFlow
+              ParchiMint
             </span>
             <div className="text-[10px] font-medium text-slate-400 dark:text-slate-500">
               Instant PDF Studio
@@ -820,7 +820,7 @@ export function App() {
 
             <div className="min-w-0 flex items-center gap-2.5 flex-wrap">
               <h1 className="text-sm sm:text-base font-bold tracking-tight text-slate-900 dark:text-slate-50 truncate">
-                Invoice Generator
+                ParchiMint
               </h1>
               <span className="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 font-mono tabular-nums text-[11px] font-medium text-slate-700 dark:text-slate-300">
                 {invoice.invoiceNumber || 'UNNUMBERED'}
@@ -1159,7 +1159,7 @@ export function App() {
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-emerald-500 shrink-0" />
               <span>
-                InvoiceFlow — 100% client-side India GST &amp; International PDF invoice generator.
+                ParchiMint — 100% client-side India GST &amp; International PDF invoice generator.
               </span>
             </div>
             <div className="flex items-center gap-4">

@@ -1,9 +1,9 @@
 {
-  "name": "invoice-generator",
+  "name": "parchimint",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Free, privacy-first online invoice generator supporting Indian GST and international VAT/tax invoicing with instant client-side A4 PDF export.",
+  "description": "ParchiMint — Free, privacy-first online invoice generator supporting Indian GST and international VAT/tax invoicing with instant client-side A4 PDF export.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build && npm run prerender",

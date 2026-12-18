@@ -17,4 +17,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://invoicegenerator.app/sitemap.xml
+Sitemap: https://parchimint.app/sitemap.xml

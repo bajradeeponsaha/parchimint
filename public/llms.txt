@@ -1,6 +1,6 @@
-# Free Online Invoice Generator (India GST & International)
+# ParchiMint — Free Online Invoice Generator (India GST & International)
 
-> A free, privacy-first, 100% browser-based online invoice generator built for Indian GST and international VAT/sales tax compliance, with instant client-side A4 PDF export and zero server-side data storage.
+> ParchiMint is a free, privacy-first, 100% browser-based online invoice generator built for Indian GST and international VAT/sales tax compliance, with instant client-side A4 PDF export and zero server-side data storage.
 
 ## Key Capabilities
 - **India GST Mode (INR ₹):** Supports `Tax Invoice` and `Bill of Supply`, 15-character GSTIN format validation, HSN/SAC line item codes, Place of Supply detection (automatic 50/50 CGST + SGST split for intra-state vs. IGST for inter-state), Export/LUT zero-rated toggle, Reverse Charge indicator, GST rate presets (0%, 5%, 12%, 18%, 28%), and Amount in Words in Indian numbering (Lakhs/Crores).

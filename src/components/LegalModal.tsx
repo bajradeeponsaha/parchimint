@@ -96,7 +96,7 @@ export function LegalModal({ activeTab, onTabChange, onClose }: LegalModalProps)
                 <strong className="text-slate-900 dark:text-slate-50">
                   Zero Server Storage Guarantee:
                 </strong>{' '}
-                This Invoice Generator runs 100% client-side inside your web browser. None of
+                ParchiMint runs 100% client-side inside your web browser. None of
                 the business details, customer information, GSTIN/Tax IDs, logos, or invoice
                 amounts you enter are transmitted to, logged by, or stored on any remote server.
               </p>
@@ -130,7 +130,7 @@ export function LegalModal({ activeTab, onTabChange, onClose }: LegalModalProps)
             <>
               <p>
                 <strong className="text-slate-900 dark:text-slate-50">As-Is Utility:</strong>{' '}
-                This free online invoice generator is provided on an &ldquo;as-is&rdquo; basis
+                ParchiMint is a free online invoice generator provided on an &ldquo;as-is&rdquo; basis
                 to help freelancers and businesses format and export invoices cleanly.
               </p>
               <p>

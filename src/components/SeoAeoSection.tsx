@@ -81,7 +81,7 @@ export function SeoAeoSection() {
           id="guide-heading"
           className="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-50"
         >
-          Free India GST &amp; International Invoice Generator — Built for Privacy
+          ParchiMint — Free India GST &amp; International Invoice Generator Built for Privacy
         </h2>
         <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
           Create professional, tax-compliant A4 PDF invoices in seconds with zero account
